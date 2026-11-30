@@ -72,23 +72,27 @@
 								{ name: "Rosso", type: "iframe", iframeType: "panoramax", iframeId: 2640998},
 								{ name: "Conca", type: "iframe", iframeType: "panoramax", iframeId: 4056147},
 								{ name: "Conca", type: "image", src: "https://www.vigliettisport.com/webcam.jpg"},
-								{ name: "Conca", type: "hls", src: "https://vps-bc4b65e2.vps.ovh.net:8080/webcam/skyline?src=/italia/piemonte/cuneo/frabosa-sottana-prato-nevoso.html?w=2597&referrer=https://www.ilmeteorologoignorante.it/"},
-								{ name: "Artesina", type: "hls", src: "https://vps-bc4b65e2.vps.ovh.net:8080/webcam/skyline?src=/italia/piemonte/cuneo/artesina-mondole-ski.html?w=88&referrer=https://www.artesina.it/"},
-								{ name: "Turra", type: "hls", src: "https://vps-bc4b65e2.vps.ovh.net:8080/webcam/skyline?src=/italia/piemonte/cuneo/artesina-mondole-ski.html?w=153&referrer=https://www.artesina.it/"},
+								{ name: "Conca", type: "hls", src: "https://vps-bc4b65e2.vps.ovh.net/nodered/webcam/skyline?src=/italia/piemonte/cuneo/frabosa-sottana-prato-nevoso.html?w=2597&referrer=https://www.ilmeteorologoignorante.it/"},
+								{ name: "Artesina", type: "hls", src: "https://vps-bc4b65e2.vps.ovh.net/nodered/webcam/skyline?src=/italia/piemonte/cuneo/artesina-mondole-ski.html?w=88&referrer=https://www.artesina.it/"},
+								{ name: "Turra", type: "hls", src: "https://vps-bc4b65e2.vps.ovh.net/nodered/webcam/skyline?src=/italia/piemonte/cuneo/artesina-mondole-ski.html?w=153&referrer=https://www.artesina.it/"},
 								{ name: "Mirafiori", type: "image", src: "https://www.simolimo.com/webcam/artesina/mirafiori/image.jpg"},
 								{ name: "Frabosa Malanotte", type: "image", src: "https://www.frabosaski.it/assets/img/webcam/malanotte.jpg"},
 								{ name: "Frabosa Malanotte", type: "iframe", src: "https://live.paesaggidigitali.it/player.html?v=7&stream=live/frabosa-malanotte"},
-								{ name: "Frabosa", type: "image", src: "https://www.frabosaski.it/assets/img/webcam/frabosa01.jpg"}
+								{ name: "Frabosa Burrino", type: "iframe", src: "https://live.paesaggidigitali.it/player.html?v=7&stream=live/frabosa-burrino"},
+								{ name: "Frabosa", type: "iframe", src: "https://live.paesaggidigitali.it/player.html?v=7&stream=live/frabosa-pista-malanotte"}
 							]},
 						"sanGiacomo" : {
 							name: "San Giacomo", webcams: [ 
-								{ name: "Alpet", type: "hls", src: "https://vps-bc4b65e2.vps.ovh.net:8080/webcam/skyline?src=/italia/piemonte/cuneo/monte-alpet.html?w=3766&referrer=https://www.sangiacomocardiniski.com/"},
+								{ name: "Alpet", type: "hls", src: "https://vps-bc4b65e2.vps.ovh.net/nodered/webcam/skyline?src=/italia/piemonte/cuneo/monte-alpet.html?w=3766&referrer=https://www.sangiacomocardiniski.com/"},
 								{ name: "Alpet Panorama", type: "hls", src: "https://cdn-005.whatsupcams.com/hls/it_roburent01.m3u8"},
-								{ name: "Cardini", type: "hls", src: "https://cdn-007.whatsupcams.com/hls/it_roburent03.m3u8"}
+								{ name: "Cardini", type: "hls", src: "https://cdn-007.whatsupcams.com/hls/it_roburent03.m3u8"},
+								{ name: "Mindino", type: "image", src: "https://www.comune.garessio.cn.it/wcam/Telecamere/Valle.jpg"}
 							]},
 						"stgree" : {
 							name: "StGree", webcams: [ 
-								{ name: "Valle", type: "iframe", src: "https://www.stgree.net/camera/2"}
+								{ name: "Valle", type: "video", src: "https://www.stgree.net/VideoContent/5"},
+								{ name: "Seggiovia", type: "video", src: "https://www.stgree.net/VideoContent/3"},
+								{ name: "Seggiovia", type: "video", src: "https://www.stgree.net/VideoContent/6"}
 							]},
 						"limone" : {
 							name: "Limone", webcams: [ 
@@ -106,7 +110,7 @@
 							name: "Vario", webcams: [
 								{ name: "Val Maira Acceglio", type: "image", src: "https://www.lemarmotte.com/webcam/webcam_online/webcam.jpg" },
 								{ name: "Entracque Paese", type: "image", src: "http://www.servizipubblicaamministrazione.it/cms/portals/104/SiscomArchivio/Webcam/entracque.jpg"},
-								{ name: "Crissolo Paese", type: "image", src: "https://www.comune.crissolo.cn.it/vivere-il-comune/webcam"},
+								{ name: "Crissolo Paese", type: "image", src: "https://www.comune.crissolo.cn.it/cgi-bin/webcam/webcam/current.jpg"},
 								{ name: "Pian della Regina", type: "image", src: "https://monvisoski.etinet.it/Monviso.jpg?nocache=1789454520297"},
 								
 							]}
@@ -121,7 +125,7 @@
 						]},
 						"stelvio" : {
 							name: "Stelvio", webcams: [
-								{ name: "Livrio", type: "hls", src: "https://vps-bc4b65e2.vps.ovh.net:8080/webcam/skyline?src=/italia/trentino-alto-adige/bolzano/ski-stelvio.html?w=354&referrer=https://passostelvio.eu/"},
+								{ name: "Livrio", type: "hls", src: "https://vps-bc4b65e2.vps.ovh.net/nodered/webcam/skyline?src=/italia/trentino-alto-adige/bolzano/ski-stelvio.html?w=354&referrer=https://passostelvio.eu/"},
 								{ name: "Livrio", type: "image", src: "https://www.pirovano.it/webcams/stelviolive_10.jpg"},
 								{ name: "Trincerone", type: "image", src: "https://www.pirovano.it/webcams/stelviolive_09.jpg"},
 								{ name: "Trincerone", type: "image", src: "https://www.pirovano.it/webcams/stelviolive_08.jpg"},
@@ -133,17 +137,33 @@
 								{ name: "Bormio 2000", type: "iframe", src: "https://webtv.feratel.com/webtv/?cam=6220&design=v5&lg=it"},
 								{ name: "Bormio 3000", type: "iframe", src: "https://webtv.feratel.com/webtv/?cam=6221&design=v5&lg=it"}									
 						]},
+						"livigno" : {
+							name: "Livigno", webcams: [ 
+								{ name: "Livigno", type: "iframe", src: "https://live.paesaggidigitali.it/player.html?v=7&stream=live/livigno-al-planel"},
+								{ name: "Livigno", type: "iframe", src: "https://live.paesaggidigitali.it/player.html?v=7&stream=live/livigno-panorama"},									
+						]},
 				}},				
 				"trentino" : {
 					name: "Trentino", locations: {
 						"sanpellegrino" : {
 							name: "San Pellegrino", webcams: [ 
-								{ name: "San Pellegrino", type: "iframe", src: "https://4k.meteocam.it/cimauomo/"},	
-								{ name: "Col Margherita", type: "iframe", src: "https://4k.realcam.it/pano19/"}
+								{ name: "San Pellegrino", type: "iframe", src: "https://webtv.feratel.com/webtv/?cam=6415&design=v5&lg=it"},	
+								{ name: "Col Margherita", type: "iframe", src: "https://4k.realcam.it/pano19/"},
+								{ name: "Col Margherita", type: "iframe", src: "https://webtv.feratel.com/webtv/?cam=6414&design=v5&lg=it"}
 						]},
 						"valgardena" : {
 							name: "Val Gardena", webcams: [
 								{ name: "Val Gardena", type: "iframe", src: "https://webtv.feratel.com/webtv/?cam=6340&design=v5&lg=it"}
+						]}
+					}
+				},
+				"friuliveneziagiulia" : {
+					name: "Friuli Venezia Giulia", locations: {
+						"varie" : {
+							name: "Varie", webcams: [ 
+								{ name: "Zoncolan", type: "iframe", iframeType: "panoramax", iframeId: 2669},
+								{ name: "Tarvisio", type: "iframe",  src: "https://webtv.feratel.com/webtv/?cam=6270&design=v5&lg=it"},
+								{ name: "Kranjska Gora", type: "hls",  src: "https://cdn-005.whatsupcams.com/hls/si_kranjskagora12.m3u8"},
 						]}
 					}
 				},
@@ -153,16 +173,17 @@
 							name: "Santo Stefano D'Aveto", webcams: [ 
 								{ name: "Prato Cipolla", type: "image", src: "https://retelimet.centrometeoligure.it/stazioni/meteo-cipolla/webcam/current.jpg"},
 								{ name: "Monte Bue", type: "image", src: "http://www.webcam.pc.it/webcam/montebue.jpg"},
-								{ name: "Rocca D'Aveto", type: "image", src: "https://retelimet.centrometeoligure.it/stazioni/meteo-rocca/rocca.jpg"}								
+								{ name: "Rocca D'Aveto", type: "image", src: "https://retelimet.centrometeoligure.it/stazioni/meteo-rocca/rocca.jpg"}				,
+								{ name: "Rocca D'Aveto", type: "image", src: "https://retelimet.centrometeoligure.it/stazioni/meteo-rocca/rocca2.jpg"}									
 							]},
 						"genova" : {
 							name: "Genova", webcams: [ 
 								{ name: "Apparizione", type: "image", src: "http://apparizionemeteo.altervista.org/images/cameracam1/cam.jpg"},					
-								{ name: "Lanterna", type: "image", src: "https://vps-bc4b65e2.vps.ovh.net:8080/webcam/genova?src=tursi&referrer=https://smart.comune.genova.it/"},
-								{ name: "Nervi", type: "image", src: "https://vps-bc4b65e2.vps.ovh.net:8080/webcam/genova?src=nervi&referrer=https://smart.comune.genova.it/"},
-								{ name: "Parchi Nervi", type: "image", src: "https://vps-bc4b65e2.vps.ovh.net:8080/webcam/genova?src=raccoltefrugone&referrer=https://smart.comune.genova.it/"},
-								{ name: "Torre Gropallo", type: "image", src: "https://vps-bc4b65e2.vps.ovh.net:8080/webcam/genova?src=gropallo&referrer=https://smart.comune.genova.it/"},
-								{ name: "De Ferrari", type: "image", src: "https://vps-bc4b65e2.vps.ovh.net:8080/webcam/genova?src=deferrari&referrer=https://smart.comune.genova.it/"},
+								{ name: "Lanterna", type: "image", src: "https://vps-bc4b65e2.vps.ovh.net/nodered/webcam/genova?src=tursi&referrer=https://smart.comune.genova.it/"},
+								{ name: "Nervi", type: "image", src: "https://vps-bc4b65e2.vps.ovh.net/nodered/webcam/genova?src=nervi&referrer=https://smart.comune.genova.it/"},
+								{ name: "Parchi Nervi", type: "image", src: "https://vps-bc4b65e2.vps.ovh.net/nodered/webcam/genova?src=raccoltefrugone&referrer=https://smart.comune.genova.it/"},
+								{ name: "Torre Gropallo", type: "image", src: "https://vps-bc4b65e2.vps.ovh.net/nodered/webcam/genova?src=gropallo&referrer=https://smart.comune.genova.it/"},
+								{ name: "De Ferrari", type: "image", src: "https://vps-bc4b65e2.vps.ovh.net/nodered/webcam/genova?src=deferrari&referrer=https://smart.comune.genova.it/"},
 								{ name: "Terrazza Colombo - Levante", type: "iframe", src: "https://g0.ipcamlive.com/player/player.php?alias=6286693e4e708&skin=white&autoplay=1"},
 								{ name: "Terrazza Colombo - Centro", type: "iframe", src: "https://g0.ipcamlive.com/player/player.php?alias=6166ebad0c2a0&skin=white&autoplay=1"},
 								{ name: "Terrazza Colombo - Ponente", type: "iframe", src: "https://g0.ipcamlive.com/player/player.php?alias=6166eb417160c&skin=white&autoplay=1"},
@@ -171,10 +192,10 @@
 						"monti" : {
 							name: "Monti", webcams: [
 								{ name: "Monte Caucaso", type: "image", src: "https://www.tripwebcam.com/webcam-live/rifugiocaucaso/cam.jpg"},
-								{ name: "Rigugio Argentea", type: "hls", src: "https://vps-bc4b65e2.vps.ovh.net:8080/webcam/ipcamlive/688a0cc836060"},
+								{ name: "Rigugio Argentea", type: "hls", src: "https://vps-bc4b65e2.vps.ovh.net/nodered/webcam/ipcamlive/688a0cc836060"},
 								{ name: "Beigua", type: "image", src: "https://retelimet.centrometeoligure.it/stazioni/meteo-beigua/data/webcam/webcam.php"},
 								{ name: "Torriglia", type: "iframe", src: "https://g0.ipcamlive.com/player/player.php?alias=63ff68a35780d&skin=white&autoplay=1"},
-								{ name: "Rifugio Antola", type: "image", src: "https://retelimet.centrometeoligure.it/stazioni/meteo-rifugio-parco-antola/data/webcam/antolacam.jpg"},
+								{ name: "Rifugio Antola", type: "image", src: "https://www.tripwebcam.com/webcam-live/rifugioparcoantola/lagobrugneto.jpg"},
 								{ name: "Rifugio La Terza", type: "image", src: "https://www.tripwebcam.com/webcam-live/rifugiolaterza/cam.jpg"},
 							]}	
 					}
@@ -283,6 +304,17 @@
 							  $video.play();
 							});
 						}
+						$el.append($video);
+					}
+					else if(entry.type == "video") {
+						const $video = $('<video>', {
+							class: "carouselImg",
+							src: entry.src,
+							autoplay: true,
+							muted: true,
+							playsinline: true
+						});
+
 						$el.append($video);
 					}
 					else if(entry.type == "iframe") {
